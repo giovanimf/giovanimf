@@ -6,7 +6,7 @@ Sou Desenvolvedor Full Stack com mais de 5 anos de experiência em desenvolvimen
 
 Minha trajetória começou com PHP e WordPress, desenvolvendo temas e plugins personalizados, integrações com APIs REST, funcionalidades avançadas e otimizações de performance. Atualmente, atuo como Desenvolvedor Front-End Pleno na Apiki, trabalhando com WordPress, React, JavaScript e TypeScript, com foco em soluções escaláveis, performance e qualidade de código.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-000?style=flat&logo=vercel&logoColor=white)](https://giovanimfportfolio.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000?style=flat&logo=vercel&logoColor=white)](https://giovanimatos.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giovanimatoss)
 
 ---
