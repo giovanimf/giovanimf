@@ -2,7 +2,9 @@
 
 **`Desenvolvedor Full-Stack`** · Manaus, AM · +5 anos de experiência
 
-Desenvolvo sistemas web com **Next.js, React, TypeScript, Node.js, PHP e WordPress**, com foco em performance, escalabilidade e código limpo (Clean Code, SOLID). Faço de tudo: de páginas criadas a partir do Figma a APIs REST, modelagem de dados e recuperação de sites WordPress hackeados. Uso IA no dia a dia do desenvolvimento e estou cursando pós em **Engenharia de Software em IA Aplicada**. Nas horas vagas sou geek, músico e crio jogos 🎮
+Sou Desenvolvedor Full Stack com mais de 5 anos de experiência em desenvolvimento web, atuando na criação e evolução de aplicações, plataformas digitais, sites institucionais e e-commerces. Atualmente, estou cursando uma pós-graduação em Engenharia de Software com IA Aplicada e me especializando em Cibersegurança, buscando ampliar meus conhecimentos e atuação nessas áreas.
+
+Minha trajetória começou com PHP e WordPress, desenvolvendo temas e plugins personalizados, integrações com APIs REST, funcionalidades avançadas e otimizações de performance. Atualmente, atuo como Desenvolvedor Front-End Pleno na Apiki, trabalhando com WordPress, React, JavaScript e TypeScript, com foco em soluções escaláveis, performance e qualidade de código.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-000?style=flat&logo=vercel&logoColor=white)](https://giovanimfportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giovanimatoss)
